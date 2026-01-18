@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|c:\\users\\leito\\desktop\\estudio\\arquitectura de sofware\\actividad_3\\administrador_de_stock\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|c:\\users\\leito\\desktop\\estudio\\arquitectura de sofware\\actividad_3\\administrador_de_stock\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|c:\\users\\leito\\desktop\\estudio\\arquitectura de sofware\\actividad_3\\administrador_de_stock\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|c:\\users\\leito\\desktop\\estudio\\arquitectura de sofware\\actividad_3\\administrador_de_stock\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB89CB32-D9A9-4569-B545-14354479BBB2}|Administrador_De_Stock.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form3.cs",
+              "RelativeToolTip": "Form3.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T00:15:02.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T00:13:33.947Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T23:11:51.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\leito\\Desktop\\estudio\\arquitectura de sofware\\actividad_3\\Administrador_De_Stock\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T22:46:33.051Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

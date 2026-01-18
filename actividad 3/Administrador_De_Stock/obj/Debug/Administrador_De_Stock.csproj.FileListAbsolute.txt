@@ -1,0 +1,34 @@
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.exe.config
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.exe
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.pdb
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.AssemblyReference.cache
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Form1.resources
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Properties.Resources.resources
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.GenerateResource.cache
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.CoreCompileInputs.cache
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.exe
+C:\Users\laboratorio_BV\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.pdb
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.exe.config
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.exe
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.pdb
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.AssemblyReference.cache
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.exe.config
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Form1.resources
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Properties.Resources.resources
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.GenerateResource.cache
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.CoreCompileInputs.cache
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.exe
+C:\Users\leito\Desktop\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.pdb
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.exe.config
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.exe
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\bin\Debug\Administrador_De_Stock.pdb
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.AssemblyReference.cache
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.exe.config
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Form1.resources
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Properties.Resources.resources
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.GenerateResource.cache
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.csproj.CoreCompileInputs.cache
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.exe
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.pdb
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Form2.resources
+C:\Users\leito\Desktop\estudio\arquitectura de sofware\actividad_3\Administrador_De_Stock\obj\Debug\Administrador_De_Stock.Form3.resources
